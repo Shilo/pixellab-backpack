@@ -1,6 +1,6 @@
 # PixelLab Backpack
 
-**Keep your PixelLab art packed in one place.** An unofficial, view-only gallery for your PixelLab images: browse, search, play and organize them in your browser with your own API key.
+**Keep your PixelLab art packed in one place.** Browse, search, play and organize your PixelLab images in the browser with your own API key.
 
 **[Open the app](https://shilo.github.io/pixellab-backpack/)** · [MIT license](LICENSE)
 
